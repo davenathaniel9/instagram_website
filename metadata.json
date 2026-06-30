@@ -1,0 +1,8 @@
+{
+  "name": "Lumina Social",
+  "description": "A high-end, content-first minimalist social platform for sharing visual stories and photography, powered by Gemini AI caption assistance.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

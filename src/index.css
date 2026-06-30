@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Lumina Color Palette from Design System */
+  --color-surface-bg: #f9f9f9;
+  --color-lumina-red: #bb0022;
+  --color-lumina-red-container: #e51831;
+  --color-lumina-border: #cfc4c5;
+  --color-lumina-border-light: #efeefe;
+  --color-lumina-dark: #1a1c1c;
+  --color-lumina-gray-text: #4c4546;
+}
+
+/* Custom scrollbar hiding helper utilities */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Base styling */
+body {
+  background-color: var(--color-surface-bg);
+  color: var(--color-lumina-dark);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Aspect ratio helpers if needed */
+.aspect-square {
+  aspect-ratio: 1 / 1;
+}
+
+/* Double click pop animation */
+@keyframes heartBurst {
+  0% { transform: scale(0) rotate(-15deg); opacity: 0; }
+  15% { transform: scale(1.2) rotate(10deg); opacity: 0.9; }
+  30% { transform: scale(0.9) rotate(-5deg); opacity: 1; }
+  80% { transform: scale(1) rotate(0deg); opacity: 1; }
+  100% { transform: scale(1.5) rotate(5deg); opacity: 0; }
+}
+
+.animate-heart-burst {
+  animation: heartBurst 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
